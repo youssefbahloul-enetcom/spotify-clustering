@@ -1,0 +1,9 @@
+# Ignore the web dashboard entirely
+spotify-dashboard/
+
+# Ignore extracted notebook markdown file
+spotify_content.md
+
+# OS metadata
+.DS_Store
+Thumbs.db
